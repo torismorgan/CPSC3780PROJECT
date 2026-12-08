@@ -420,9 +420,18 @@ int main(int argc, char* argv[]) {
                 if (packet.sequence == expectedSequence) {
                     const std::size_t amount = packet.payload.size();
 
-                    if (amount > advertisedSize - receivedBytes) {
-                        std::cerr << "fielddrop-recv: DATA exceeds "
-                                     "advertised file size\n";
+                    // New DATA must be exactly the next chunk length:
+                    // min(512, advertised_file_size - accepted_bytes).
+                    const std::size_t remaining =
+                        advertisedSize - receivedBytes;
+                    const std::size_t expectedLength =
+                        remaining < kMaxPayloadBytes ? remaining
+                                                     : kMaxPayloadBytes;
+                    if (amount != expectedLength) {
+                        std::cerr << "fielddrop-recv: ignored DATA "
+                                  << packet.sequence << ": length "
+                                  << amount << ", expected "
+                                  << expectedLength << "\n";
                         break;
                     }
 
