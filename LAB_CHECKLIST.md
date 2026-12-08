@@ -10,11 +10,14 @@ Tick each box as you go.
   git clone https://github.com/torismorgan/CPSC3780PROJECT.git
   cd CPSC3780PROJECT
   ```
-- [ ] Put the course tools and the starter **side by side**, outside the project:
+- [ ] Download from the course page (they are **not** on GitHub):
+  `FieldDrop_Student_Starter.zip` and the course-tools ZIP that matches
+  `uname -m` (`x86_64` or `arm64`). Save them in the folder **above** `CPSC3780PROJECT`.
+- [ ] Unzip them side by side, outside the project:
   ```sh
   cd ..
-  unzip CPSC3780PROJECT/FieldDrop_Student_Starter.zip      # or copy it from the course page
-  unzip FieldDrop_Course_Tools_Linux_$(uname -m).zip       # pick the one that matches uname -m
+  unzip FieldDrop_Student_Starter.zip
+  unzip FieldDrop_Course_Tools_Linux_x86_64.zip    # use arm64 if uname -m says aarch64
   cd CPSC3780PROJECT
   ```
   You should now have `../FieldDrop_Student_Starter/` and `../FieldDrop_Course_Tools/`.
