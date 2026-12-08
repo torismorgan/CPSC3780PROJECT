@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FieldDrop Final Report</title>
+<style>
+  @page { size: letter; margin: 0.75in; }
+  body { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 10.5pt; line-height: 1.4; color: #111; }
+  h1 { font-size: 18pt; margin: 0 0 4px; }
+  h2 { font-size: 13pt; margin: 18px 0 6px; border-bottom: 1px solid #999; padding-bottom: 2px; }
+  h3 { font-size: 11pt; margin: 12px 0 4px; }
+  p, li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 6px 0; font-size: 9pt; }
+  th, td { border: 1px solid #aaa; padding: 3px 5px; text-align: left; vertical-align: top; }
+  th { background: #eee; }
+  code, pre { font-family: Menlo, Consolas, monospace; font-size: 8.5pt; }
+  pre { background: #f5f5f5; border: 1px solid #ddd; padding: 6px; white-space: pre-wrap; }
+  .todo { background: #fff3a0; }
+  .meta { color: #444; margin-bottom: 10px; }
+  figure { margin: 6px 0; text-align: center; }
+  figcaption { font-size: 9pt; color: #444; }
+  .page-break { page-break-before: always; }
+</style>
+</head>
+<body>
+
+<h1>FieldDrop: Reliable File Transfer over UDP</h1>
+<div class="meta">CPSC 3780 Data Communication &amp; Networking, Fall 2026 — Group <span class="todo">XX</span><br>
+Victoria Morgan (sender) · Joshua Oko (receiver, packet code)</div>
+
+<h2>1. Overview</h2>
+<p>FieldDrop moves one file (0–262,144 bytes) from <code>fielddrop-send</code> to
+<code>fielddrop-recv</code> over IPv4 UDP using stop-and-wait: one packet is
+outstanding at a time, and it is resent until its matching reply arrives.
+Every datagram has a 20-byte header (magic <code>0x4644</code>, version 1,
+type, Session ID, sequence, length, reserved, CRC-32) and up to 512 payload
+bytes. Both programs are written in C++17 and share
+<code>source/fielddrop_packet.cpp</code>, which encodes and validates packets.</p>
+
+<h2>2. State diagrams</h2>
+<figure>
+<svg viewBox="0 0 700 210" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial" font-size="11">
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+  <g fill="#fff" stroke="#333">
+    <rect x="10" y="20" width="110" height="44" rx="6"/>
+    <rect x="170" y="20" width="120" height="44" rx="6"/>
+    <rect x="340" y="20" width="120" height="44" rx="6"/>
+    <rect x="510" y="20" width="120" height="44" rx="6"/>
+    <rect x="290" y="140" width="130" height="44" rx="6"/>
+    <rect x="560" y="140" width="110" height="44" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="65" y="40">VALIDATE</text><text x="65" y="55" font-size="9">args, read file</text>
+    <text x="230" y="40">WAIT ACK 0</text><text x="230" y="55" font-size="9">HELLO sent</text>
+    <text x="400" y="40">WAIT ACK n</text><text x="400" y="55" font-size="9">DATA n sent</text>
+    <text x="570" y="40">WAIT FIN_ACK</text><text x="570" y="55" font-size="9">FIN N+1 sent</text>
+    <text x="355" y="160">FAIL (exit 1/2)</text><text x="355" y="175" font-size="9">no packet / 10 tries</text>
+    <text x="615" y="160">DONE (exit 0)</text>
+  </g>
+  <g stroke="#333" fill="none" marker-end="url(#a)">
+    <path d="M120,42 L170,42"/>
+    <path d="M290,42 L340,42"/>
+    <path d="M460,42 L510,42"/>
+    <path d="M445,64 C485,105 470,110 432,66" />
+    <path d="M630,52 L620,140"/>
+    <path d="M65,64 L300,150"/>
+    <path d="M230,64 L330,140"/>
+    <path d="M400,64 L370,140"/>
+    <path d="M570,64 L400,140"/>
+  </g>
+  <g font-size="9" fill="#333">
+    <text x="122" y="36">send HELLO</text>
+    <text x="292" y="36">ACK 0</text>
+    <text x="462" y="36">ACK of last</text>
+    <text x="470" y="92">ACK n → DATA n+1</text>
+    <text x="80" y="110">bad args / &gt;256 KiB</text>
+    <text x="440" y="125">timeout ×10 in any WAIT</text>
+    <text x="628" y="100">FIN_ACK</text>
+  </g>
+</svg>
+<figcaption>Figure 1. Sender. In every WAIT state a 500 ms timeout resends the same packet (at most 10 transmissions); wrong, invalid or foreign replies are ignored and do not reset the timer.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 700 200" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial" font-size="11">
+  <defs><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+  <g fill="#fff" stroke="#333">
+    <rect x="10" y="20" width="120" height="44" rx="6"/>
+    <rect x="200" y="20" width="150" height="44" rx="6"/>
+    <rect x="430" y="20" width="130" height="44" rx="6"/>
+    <rect x="200" y="135" width="150" height="44" rx="6"/>
+    <rect x="590" y="20" width="100" height="44" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="70" y="40">IDLE</text><text x="70" y="55" font-size="9">no timer</text>
+    <text x="275" y="40">RECEIVING</text><text x="275" y="55" font-size="9">15 s idle timer</text>
+    <text x="495" y="40">FIN LINGER</text><text x="495" y="55" font-size="9">6 s after last FIN</text>
+    <text x="275" y="155">FAIL (exit 1)</text><text x="275" y="170" font-size="9">temp file removed</text>
+    <text x="640" y="45">DONE (0)</text>
+  </g>
+  <g stroke="#333" fill="none" marker-end="url(#b)">
+    <path d="M130,42 L200,42"/>
+    <path d="M350,42 L430,42"/>
+    <path d="M560,42 L590,42"/>
+    <path d="M275,64 L275,135"/>
+    <path d="M70,64 L200,150"/>
+    <path d="M495,20 C520,-5 470,-5 495,20"/>
+    <path d="M275,20 C300,-5 250,-5 275,20"/>
+  </g>
+  <g font-size="9" fill="#333">
+    <text x="136" y="34">valid HELLO</text><text x="136" y="76">→ ACK 0</text>
+    <text x="355" y="36">valid FIN → rename,</text><text x="355" y="74">FIN_ACK</text>
+    <text x="564" y="36">6 s</text>
+    <text x="282" y="105">15 s quiet / I/O error</text>
+    <text x="40" y="110">output exists</text>
+    <text x="300" y="12">DATA n=exp → write, ACK; n=exp−1 → re-ACK</text>
+    <text x="520" y="12">dup FIN → FIN_ACK</text>
+  </g>
+</svg>
+<figcaption>Figure 2. Receiver. Only the endpoint and Session ID from the accepted HELLO are served; everything else is ignored.</figcaption>
+</figure>
+
+<h2>3. Implementation decisions</h2>
+<h3>Packet code (shared)</h3>
+<ul>
+<li>Integers are written and read byte by byte in big-endian order, so the code does not depend on the host's byte order.</li>
+<li>CRC-32 is zlib <code>crc32</code> starting at 0 over header bytes 0–15 then the payload.</li>
+<li><code>parsePacket</code> rejects: short datagrams, wrong magic/version/type, nonzero reserved field, zero Session ID, length &gt; 512, datagram size ≠ 20 + length, bad CRC, and per-type rules (HELLO seq 0 with 4 bytes, DATA 1–512 bytes and seq ≥ 1, no payload on ACK/FIN/FIN_ACK).</li>
+<li>Our encoder reproduces all five published ABC packets byte for byte (<code>make check-vectors</code>, <code>tests/PACKET_VECTORS.md</code>).</li>
+</ul>
+<h3>Sender</h3>
+<ul>
+<li>All checks happen before the socket is created: argument count, port (digits only, 1–65535), input readable, size ≤ 262,144 bytes, hostname resolves to IPv4. The whole file is read once, so the advertised size and the sent bytes come from one snapshot.</li>
+<li>One unconnected UDP socket is used for the whole transfer, so the source port never changes. The Session ID is a random nonzero 32-bit value.</li>
+<li>Each transmission sets a deadline 500 ms ahead. <code>poll</code> waits only for the time left, so ignored replies never extend the timer. After 10 transmissions without the matching reply, the sender exits 1.</li>
+<li>A reply counts only if it comes from the chosen IP and port, passes <code>parsePacket</code>, has the current Session ID, and has the expected type and sequence.</li>
+<li>The receive buffer is 533 bytes (one more than the largest legal packet), so an oversized datagram is seen as the wrong size instead of being silently cut.</li>
+<li>Every send, receive, timeout and ignored packet is logged with a timestamp; the last line reports elapsed time, retransmissions and peak memory.</li>
+</ul>
+<h3>Receiver</h3>
+<ul>
+<li>Refuses to start if OUTPUT_FILE exists, and checks again before creating the temporary file. The temporary file is created next to the output (<code>O_EXCL</code>), so the final <code>rename</code> is on the same filesystem.</li>
+<li>New DATA must have the expected sequence <em>and</em> exactly <code>min(512, size − accepted)</code> bytes. DATA with sequence <code>expected − 1</code> is re-ACKed without writing, which suppresses duplicates even after the last byte.</li>
+<li>FIN is accepted only when its sequence equals the expected sequence and all advertised bytes have arrived (an early FIN is ignored). The file is <code>fsync</code>ed, closed and renamed, and only then is FIN_ACK sent.</li>
+<li>Timers: none before the first HELLO; 15 s of no valid packet from the active peer ends the transfer and removes the temporary file; after FIN the receiver answers repeated FINs until 6 s after the latest one, then exits 0.</li>
+</ul>
+
+<h2>4. Required tests and reference-peer results</h2>
+<p>All runs used the course tools <span class="todo">1.0.0</span> and <code>tests/run_all.sh</code>, which calls the course <code>run_case.sh</code> for tests 1–18 with three pairs. Full logs: <code>evidence/tests/</code>; summary: <code>evidence/tests/summary.tsv</code>.</p>
+<table>
+<tr><th>#</th><th>Test (relay rule)</th><th>Expected</th><th>Group → group</th><th>Group → ref</th><th>Ref → group</th></tr>
+<tr><td>1</td><td>Empty file</td><td>Success, 0 bytes</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>2</td><td>ABC</td><td>Success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>3</td><td>All byte values</td><td>Success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>4</td><td>8 KiB, <code>delay:c2s:DATA:1:first</code></td><td>Success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>5</td><td>262,144 bytes</td><td>Success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>6</td><td><code>drop:s2c:ACK:0:first</code></td><td>HELLO resent</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>7</td><td><code>drop:c2s:DATA:1:first</code></td><td>DATA resent</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>8</td><td><code>drop:s2c:ACK:1:first</code></td><td>Dup DATA not appended</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>9</td><td><code>drop:s2c:FIN_ACK:2:first</code></td><td>FIN resent</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>10</td><td><code>corrupt:c2s:DATA:1:first</code></td><td>Corrupt DATA ignored</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>11</td><td><code>duplicate:c2s:DATA:1:first</code></td><td>No duplicate bytes</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>12</td><td><code>--inject wrong-session</code></td><td>Ignored, success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>13</td><td><code>--inject wrong-endpoint</code></td><td>Ignored, success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>14</td><td><code>--inject early-fin</code></td><td>Ignored, success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>15</td><td>262,145 bytes</td><td>Sender fails, no packet</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>16</td><td>Output exists</td><td>Both fail, file kept</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>17</td><td><code>drop:c2s:DATA:1:all</code></td><td>Sender fails; temp removed</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>18</td><td><code>--inject bad-version</code></td><td>Ignored, success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+</table>
+
+<h2>5. SHA-256 comparisons and Kathará</h2>
+<p>For every successful run, <code>run_all.sh</code> records the input and output SHA-256 in <code>hashes.txt</code>. Fixture hashes:</p>
+<table>
+<tr><th>Fixture</th><th>Bytes</th><th>SHA-256</th></tr>
+<tr><td>abc.txt</td><td>3</td><td><code>b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78</code></td></tr>
+<tr><td>empty.bin</td><td>0</td><td><code>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code></td></tr>
+<tr><td>station_readings.csv</td><td>33,496</td><td><code>b88d593efa4bfa7ea0d7c450575563a65d94a4658aa723c60f3f4638230aa105</code></td></tr>
+</table>
+<p><strong>Kathará.</strong> pc1 (10.0.0.1) ran the sender, pc2 (10.0.0.2) the receiver writing to <code>/tmp/fielddrop-output.bin</code>. <span class="todo">Commands, exit codes and the two matching hashes from <code>evidence/kathara/</code>.</span></p>
+
+<h2>6. Field trial</h2>
+<p><strong>File.</strong> <code>field-trial/station_readings.csv</code> (33,496 bytes, 66 DATA packets): one simulated week of 15-minute readings from a prairie weather/soil station — temperature with a daily cycle, humidity, wind, soil moisture and battery voltage — generated by our C++ program <code>make_field_data.cpp</code> with a fixed seed.</p>
+<p><strong>Settings.</strong> A: <code>drop:c2s:DATA:10:first</code>. B: <code>corrupt:s2c:ACK:20:first</code>. <span class="todo">Both transferred successfully with matching SHA-256 (results/settingA-check, settingB-check).</span></p>
+<p><strong>Change.</strong> Before (commit <code>12ab320</code>) the sender always allocated a 262,145-byte buffer for the input. After (commit <code>67bb798</code>) it reads the file size first and allocates only size + 1. <strong>Expected effect, stated before measuring:</strong> peak memory drops by about 220 KiB for this 33 KiB file; elapsed time and retransmissions stay the same, because under setting A the single 500 ms timeout dominates.</p>
+<table>
+<tr><th>Phase</th><th>Trial</th><th>Commit</th><th>Exit</th><th>SHA match</th><th>Elapsed (s)</th><th>Retrans.</th><th>Max RSS (KiB)</th></tr>
+<tr><td>before</td><td>1</td><td>12ab320</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>before</td><td>2</td><td>12ab320</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>before</td><td>3</td><td>12ab320</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>after</td><td>1</td><td>67bb798</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>after</td><td>2</td><td>67bb798</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>after</td><td>3</td><td>67bb798</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+</table>
+<p class="todo">Result and explanation (fill after lab run).</p>
+
+<h2>7. Explained packet trace</h2>
+<p>Sender log for an 8 KiB transfer where the first copy of DATA 3 was lost (<code>evidence/local/retransmission-trace.txt</code>):</p>
+<pre>[0.002] send HELLO seq 0 len 4 (transmission 1/10)
+[0.002] recv ACK seq 0
+[0.003] send DATA seq 1 len 512 (transmission 1/10)
+[0.003] recv ACK seq 1
+[0.003] send DATA seq 2 len 512 (transmission 1/10)
+[0.003] recv ACK seq 2
+[0.003] send DATA seq 3 len 512 (transmission 1/10)   &lt;- lost
+[0.504] timeout waiting for ACK seq 3
+[0.504] send DATA seq 3 len 512 (transmission 2/10)
+[0.505] recv ACK seq 3
+[0.505] send DATA seq 4 len 512 (transmission 1/10)</pre>
+<p>HELLO announces 8,192 bytes and is ACKed with sequence 0. DATA 1 and 2 are ACKed at once. The first DATA 3 never reaches the receiver, so no ACK 3 arrives. Exactly 500 ms after that transmission (0.003 → 0.504 s) the timer expires and the sender resends the identical DATA 3 as transmission 2 of 10. The receiver's expected sequence is still 3, so it appends the bytes once and sends ACK 3; the sender then moves on to DATA 4. The transfer finished with 1 retransmission and matching bytes. <span class="todo">Replace or add a relay-logged trace from the lab run, e.g. test 8, which also shows duplicate suppression.</span></p>
+
+<h2>8. Known limitations</h2>
+<ul>
+<li>Stop-and-wait sends one packet per round trip, so throughput is low on long links. This is required by the specification.</li>
+<li>The fixed 500 ms timeout is not adapted to the measured round-trip time.</li>
+<li>CRC-32 detects accidental corruption only; it does not authenticate packets.</li>
+<li>If a process is killed (for example with <code>SIGKILL</code>), the receiver's temporary file is left behind; the spec puts this out of scope.</li>
+<li>Our own Mac tests used a small local test receiver; graded fault cases rely on the course relay runs on Linux.</li>
+</ul>
+
+<h2>9. Contributions</h2>
+<table>
+<tr><th>Member</th><th>Work</th></tr>
+<tr><td>Victoria Morgan</td><td>Sender (<code>sender.cpp</code>), Makefile, packet-vector checker, test and field-trial scripts, field-trial data generator and sender change, Kathará guide, report.</td></tr>
+<tr><td>Joshua Oko</td><td>Packet encoder/parser (<code>fielddrop_packet.cpp</code>), receiver (<code>receiver.cpp</code>) <span class="todo">, plus any other work</span>.</td></tr>
+</table>
+<p>AI assistance (Claude) is disclosed in <code>ACKNOWLEDGMENTS.md</code>, with what the group verified.</p>
+
+</body>
+</html>
