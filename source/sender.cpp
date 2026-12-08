@@ -13,6 +13,7 @@
 #include <netdb.h>
 #include <netinet/in.h>
 #include <poll.h>
+#include <sys/resource.h>
 #include <sys/socket.h>
 #include <unistd.h>
 
@@ -50,6 +51,19 @@ const char* typeName(PacketType type) {
         case PacketType::FinAck: return "FIN_ACK";
     }
     return "UNKNOWN";
+}
+
+// Peak resident memory of this process in KiB (field-trial metric).
+long maxRssKiB() {
+    rusage usage{};
+    if (getrusage(RUSAGE_SELF, &usage) != 0) {
+        return -1;
+    }
+#ifdef __APPLE__
+    return usage.ru_maxrss / 1024;  // macOS reports bytes
+#else
+    return usage.ru_maxrss;         // Linux reports KiB
+#endif
 }
 
 // Timestamped log line on stderr: "[   12.345] message".
@@ -400,5 +414,9 @@ int main(int argc, char* argv[]) {
     logLine() << "transfer complete: " << contents.size() << " bytes, "
           << sender.transmissions() << " transmissions, "
           << sender.retransmissions() << " retransmissions\n";
+    logLine() << "stats: elapsed_s="
+              << std::chrono::duration<double>(Clock::now() - kStart).count()
+              << " retransmissions=" << sender.retransmissions()
+              << " max_rss_kib=" << maxRssKiB() << "\n";
     return 0;
 }

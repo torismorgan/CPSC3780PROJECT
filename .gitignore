@@ -9,3 +9,8 @@ FieldDrop_Student_Starter.zip
 checkpoint 3780/
 # Local testing only - not submitted
 dev/
+__pycache__/
+*.pyc
+out*.bin
+field-trial/make-field-data
+field-trial/build-*/
