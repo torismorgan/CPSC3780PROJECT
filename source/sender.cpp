@@ -108,8 +108,26 @@ bool readInput(const char* path, std::vector<std::uint8_t>& contents,
                 std::strerror(errno);
         return false;
     }
+    // Field-trial change: find the file size first and allocate only that
+    // much, instead of always allocating a 262,145-byte buffer. If the size
+    // cannot be found (e.g. a pipe), fall back to reading up to the limit + 1.
+    std::size_t toRead = kMaxFileBytes + 1;
+    in.seekg(0, std::ios::end);
+    const std::streamoff fileSize = in.tellg();
+    if (fileSize >= 0) {
+        if (static_cast<std::uint64_t>(fileSize) > kMaxFileBytes) {
+            error = "input file is larger than " +
+                    std::to_string(kMaxFileBytes) + " bytes";
+            return false;
+        }
+        // One extra byte detects a file that grew after the size check.
+        toRead = static_cast<std::size_t>(fileSize) + 1;
+    }
+    in.clear();
+    in.seekg(0, std::ios::beg);
+
     contents.clear();
-    contents.resize(kMaxFileBytes + 1);
+    contents.resize(toRead);
     in.read(reinterpret_cast<char*>(contents.data()),
             static_cast<std::streamsize>(contents.size()));
     if (in.bad()) {
