@@ -14,7 +14,7 @@
 
 ## AI assistance
 
-We used Claude (Anthropic) as a coding assistant. It helped write the sender,
+We used Claude (Anthropic) as a coding assistant. It helped edit the sender,
 a small fix to the receiver's DATA-length check, the test and field-trial
 scripts, the field-trial data generator, and drafts of the documentation and
 report.
