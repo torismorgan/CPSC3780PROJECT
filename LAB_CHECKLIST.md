@@ -53,5 +53,5 @@ Tick each box as you go.
 
 ## 6. Tell Claude
 
-- [ ] Say "lab results are pushed" and give the **group number**.
+- [ ] Say "lab results are pushed". (Group number 03 is already set.)
   Claude fills in the report, makes `report.pdf`, and builds the ZIP.
