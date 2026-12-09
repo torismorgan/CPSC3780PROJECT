@@ -71,16 +71,17 @@ sender, receiver and relay log in `field-trial/results/<run>/`.
 
 ## Results
 
-_Filled in after the lab run — copy rows from `results/measurements.csv`._
-
 | Phase | Trial | Commit | Exit (send/recv) | SHA-256 match | Elapsed (s) | Retransmissions | Max RSS (KiB) |
 |---|---|---|---|---|---|---|---|
-| before | 1 | 12ab320 | | | | | |
-| before | 2 | 12ab320 | | | | | |
-| before | 3 | 12ab320 | | | | | |
-| after | 1 | 67bb798 | | | | | |
-| after | 2 | 67bb798 | | | | | |
-| after | 3 | 67bb798 | | | | | |
+| before | 1 | 12ab320 | 0 / 0 | yes | 0.511 | 1 | 2976 |
+| before | 2 | 12ab320 | 0 / 0 | yes | 0.512 | 1 | 3136 |
+| before | 3 | 12ab320 | 0 / 0 | yes | 0.512 | 1 | 3060 |
+| after | 1 | 67bb798 | 0 / 0 | yes | 0.510 | 1 | 2892 |
+| after | 2 | 67bb798 | 0 / 0 | yes | 0.515 | 1 | 2844 |
+| after | 3 | 67bb798 | 0 / 0 | yes | 0.509 | 1 | 2656 |
+| **mean** | | | | | 0.512 / 0.511 | 1 / 1 | **3057 / 2797** |
 
-A local preview on macOS (no relay, so no fault) already showed the expected
-direction: before 1568–1696 KiB, after 1280–1472 KiB.
+Run on the course Linux PC on 2026-12-09. Both settings also passed their check run (exit 0/0, SHA-256 match, 1 retransmission each).
+
+**Result:** peak memory fell by about 260 KiB (8.5%), close to the predicted ~220 KiB, and every after-trial used less than every before-trial. Time and retransmissions did not change, as predicted, because the single 500 ms timeout dominates. In setting B the flipped byte landed in the ACK magic number, so the sender rejected ACK 20 as invalid and resent DATA 20.
+

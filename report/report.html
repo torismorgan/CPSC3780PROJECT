@@ -146,68 +146,68 @@ bytes. Both programs are written in C++17 and share
 </ul>
 
 <h2>4. Required tests and reference-peer results</h2>
-<p>All runs used the course tools <span class="todo">1.0.0</span> and <code>tests/run_all.sh</code>, which calls the course <code>run_case.sh</code> for tests 1–18 with three pairs. Full logs: <code>evidence/tests/</code>; summary: <code>evidence/tests/summary.tsv</code>.</p>
+<p>All runs used the course tools 1.0.0 on the course Linux PC (Ubuntu 24.04, g++ 13.3, code commit <code>969e958</code>) and <code>tests/run_all.sh</code>, which calls the course <code>run_case.sh</code> for tests 1–18 with three pairs. Full logs: <code>evidence/tests/</code>; summary: <code>evidence/tests/summary.tsv</code>. <strong>All 54 runs passed</strong> (18 tests × 3 pairs), with the expected exit codes in every case.</p>
 <table>
 <tr><th>#</th><th>Test (relay rule)</th><th>Expected</th><th>Group → group</th><th>Group → ref</th><th>Ref → group</th></tr>
-<tr><td>1</td><td>Empty file</td><td>Success, 0 bytes</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>2</td><td>ABC</td><td>Success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>3</td><td>All byte values</td><td>Success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>4</td><td>8 KiB, <code>delay:c2s:DATA:1:first</code></td><td>Success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>5</td><td>262,144 bytes</td><td>Success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>6</td><td><code>drop:s2c:ACK:0:first</code></td><td>HELLO resent</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>7</td><td><code>drop:c2s:DATA:1:first</code></td><td>DATA resent</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>8</td><td><code>drop:s2c:ACK:1:first</code></td><td>Dup DATA not appended</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>9</td><td><code>drop:s2c:FIN_ACK:2:first</code></td><td>FIN resent</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>10</td><td><code>corrupt:c2s:DATA:1:first</code></td><td>Corrupt DATA ignored</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>11</td><td><code>duplicate:c2s:DATA:1:first</code></td><td>No duplicate bytes</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>12</td><td><code>--inject wrong-session</code></td><td>Ignored, success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>13</td><td><code>--inject wrong-endpoint</code></td><td>Ignored, success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>14</td><td><code>--inject early-fin</code></td><td>Ignored, success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>15</td><td>262,145 bytes</td><td>Sender fails, no packet</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>16</td><td>Output exists</td><td>Both fail, file kept</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>17</td><td><code>drop:c2s:DATA:1:all</code></td><td>Sender fails; temp removed</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>18</td><td><code>--inject bad-version</code></td><td>Ignored, success</td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>1</td><td>Empty file</td><td>Success, 0 bytes</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>2</td><td>ABC</td><td>Success</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>3</td><td>All byte values</td><td>Success</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>4</td><td>8 KiB, <code>delay:c2s:DATA:1:first</code></td><td>Success</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>5</td><td>262,144 bytes</td><td>Success</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>6</td><td><code>drop:s2c:ACK:0:first</code></td><td>HELLO resent</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>7</td><td><code>drop:c2s:DATA:1:first</code></td><td>DATA resent</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>8</td><td><code>drop:s2c:ACK:1:first</code></td><td>Dup DATA not appended</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>9</td><td><code>drop:s2c:FIN_ACK:2:first</code></td><td>FIN resent</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>10</td><td><code>corrupt:c2s:DATA:1:first</code></td><td>Corrupt DATA ignored</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>11</td><td><code>duplicate:c2s:DATA:1:first</code></td><td>No duplicate bytes</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>12</td><td><code>--inject wrong-session</code></td><td>Ignored, success</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>13</td><td><code>--inject wrong-endpoint</code></td><td>Ignored, success</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>14</td><td><code>--inject early-fin</code></td><td>Ignored, success</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>15</td><td>262,145 bytes</td><td>Sender fails, no packet</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>16</td><td>Output exists</td><td>Both fail, file kept</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>17</td><td><code>drop:c2s:DATA:1:all</code></td><td>Sender fails; temp removed</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>18</td><td><code>--inject bad-version</code></td><td>Ignored, success</td><td>PASS</td><td>PASS</td><td>PASS</td></tr>
 </table>
 
 <h2>5. SHA-256 comparisons and Kathará</h2>
-<p>For every successful run, <code>run_all.sh</code> records the input and output SHA-256 in <code>hashes.txt</code>. Fixture hashes:</p>
+<p>For every successful run, <code>run_all.sh</code> records the input and output SHA-256 in <code>hashes.txt</code>. In every successful run the two hashes were identical. In test 16 the pre-existing output still hashed to <code>b48ed189…a45f4d</code> (the SHA-256 of <code>preserve me</code>); in tests 15 and 17 no output or temporary file remained. Fixture hashes:</p>
 <table>
 <tr><th>Fixture</th><th>Bytes</th><th>SHA-256</th></tr>
 <tr><td>abc.txt</td><td>3</td><td><code>b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78</code></td></tr>
 <tr><td>empty.bin</td><td>0</td><td><code>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code></td></tr>
+<tr><td>kathara_8k.bin</td><td>8,192</td><td><code>dc404a613fedaeb54034514bc6505f56b933caa5250299ba7d094377a51caa46</code></td></tr>
+<tr><td>max_256k.bin</td><td>262,144</td><td><code>2312394bd99545d9de131c24efb781e765ac1aec243f2ed9347597a793a415e9</code></td></tr>
 <tr><td>station_readings.csv</td><td>33,496</td><td><code>b88d593efa4bfa7ea0d7c450575563a65d94a4658aa723c60f3f4638230aa105</code></td></tr>
 </table>
-<p><strong>Kathará.</strong> pc1 (10.0.0.1) ran the sender, pc2 (10.0.0.2) the receiver writing to <code>/tmp/fielddrop-output.bin</code>. <span class="todo">Commands, exit codes and the two matching hashes from <code>evidence/kathara/</code>.</span></p>
+<p><strong>Kathará.</strong> pc1 (10.0.0.1) ran the sender and pc2 (10.0.0.2) ran the receiver, writing to its own <code>/tmp/fielddrop-output2.bin</code>. Ping showed 0% loss (RTT about 0.3 ms). The 8 KiB fixture (16 DATA packets) arrived in 0.136 s with no retransmissions. Sender exit 0, receiver exit 0, and the SHA-256 computed on pc1 for <code>input.bin</code> and on pc2 for the output are identical: <code>dc404a613fedaeb54034514bc6505f56b933caa5250299ba7d094377a51caa46</code>. Logs and screenshots: <code>evidence/kathara/</code>.</p>
 
 <h2>6. Field trial</h2>
 <p><strong>File.</strong> <code>field-trial/station_readings.csv</code> (33,496 bytes, 66 DATA packets): one simulated week of 15-minute readings from a prairie weather/soil station — temperature with a daily cycle, humidity, wind, soil moisture and battery voltage — generated by our C++ program <code>make_field_data.cpp</code> with a fixed seed.</p>
-<p><strong>Settings.</strong> A: <code>drop:c2s:DATA:10:first</code>. B: <code>corrupt:s2c:ACK:20:first</code>. <span class="todo">Both transferred successfully with matching SHA-256 (results/settingA-check, settingB-check).</span></p>
+<p><strong>Settings.</strong> A: <code>drop:c2s:DATA:10:first</code>. B: <code>corrupt:s2c:ACK:20:first</code>. Both transferred successfully (exit 0/0, identical SHA-256), each with exactly one retransmission (<code>field-trial/results/settingA-check</code>, <code>settingB-check</code>). In B the relay happened to flip a magic-number byte, so our sender rejected ACK 20 as invalid (<code>Invalid magic number</code>), timed out and resent DATA 20; the receiver re-ACKed it as a duplicate.</p>
 <p><strong>Change.</strong> Before (commit <code>12ab320</code>) the sender always allocated a 262,145-byte buffer for the input. After (commit <code>67bb798</code>) it reads the file size first and allocates only size + 1. <strong>Expected effect, stated before measuring:</strong> peak memory drops by about 220 KiB for this 33 KiB file; elapsed time and retransmissions stay the same, because under setting A the single 500 ms timeout dominates.</p>
 <table>
 <tr><th>Phase</th><th>Trial</th><th>Commit</th><th>Exit</th><th>SHA match</th><th>Elapsed (s)</th><th>Retrans.</th><th>Max RSS (KiB)</th></tr>
-<tr><td>before</td><td>1</td><td>12ab320</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>before</td><td>2</td><td>12ab320</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>before</td><td>3</td><td>12ab320</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>after</td><td>1</td><td>67bb798</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>after</td><td>2</td><td>67bb798</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
-<tr><td>after</td><td>3</td><td>67bb798</td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td><td class="todo"></td></tr>
+<tr><td>before</td><td>1</td><td>12ab320</td><td>0 / 0</td><td>yes</td><td>0.511</td><td>1</td><td>2976</td></tr>
+<tr><td>before</td><td>2</td><td>12ab320</td><td>0 / 0</td><td>yes</td><td>0.512</td><td>1</td><td>3136</td></tr>
+<tr><td>before</td><td>3</td><td>12ab320</td><td>0 / 0</td><td>yes</td><td>0.512</td><td>1</td><td>3060</td></tr>
+<tr><td>after</td><td>1</td><td>67bb798</td><td>0 / 0</td><td>yes</td><td>0.510</td><td>1</td><td>2892</td></tr>
+<tr><td>after</td><td>2</td><td>67bb798</td><td>0 / 0</td><td>yes</td><td>0.515</td><td>1</td><td>2844</td></tr>
+<tr><td>after</td><td>3</td><td>67bb798</td><td>0 / 0</td><td>yes</td><td>0.509</td><td>1</td><td>2656</td></tr>
+<tr><th colspan="5">Mean</th><th>before 0.512 / after 0.511</th><th>1 / 1</th><th>before 3057 / after 2797</th></tr>
 </table>
-<p class="todo">Result and explanation (fill after lab run).</p>
+<p><strong>Result.</strong> Peak memory fell from a mean of 3,057 KiB to 2,797 KiB, about 260 KiB (8.5%) less, close to the predicted 220 KiB (the buffer shrank from 262,145 to 33,497 bytes, about 223 KiB). Every after-trial used less memory than every before-trial, although the spread within each group (about 160–240 KiB) is similar in size to the difference, so three trials give a clear direction but not a precise figure. Elapsed time (0.509–0.515 s) and retransmissions (1) were unchanged, as expected: each run is dominated by the one 500 ms timeout for the dropped DATA 10. All 6 trials produced a byte-identical file. The change is a real resource improvement with no effect on protocol behaviour.</p>
 
 <h2>7. Explained packet trace</h2>
-<p>Sender log for an 8 KiB transfer where the first copy of DATA 3 was lost (<code>evidence/local/retransmission-trace.txt</code>):</p>
-<pre>[0.002] send HELLO seq 0 len 4 (transmission 1/10)
-[0.002] recv ACK seq 0
-[0.003] send DATA seq 1 len 512 (transmission 1/10)
-[0.003] recv ACK seq 1
-[0.003] send DATA seq 2 len 512 (transmission 1/10)
-[0.003] recv ACK seq 2
-[0.003] send DATA seq 3 len 512 (transmission 1/10)   &lt;- lost
-[0.504] timeout waiting for ACK seq 3
-[0.504] send DATA seq 3 len 512 (transmission 2/10)
-[0.505] recv ACK seq 3
-[0.505] send DATA seq 4 len 512 (transmission 1/10)</pre>
-<p>HELLO announces 8,192 bytes and is ACKed with sequence 0. DATA 1 and 2 are ACKed at once. The first DATA 3 never reaches the receiver, so no ACK 3 arrives. Exactly 500 ms after that transmission (0.003 → 0.504 s) the timer expires and the sender resends the identical DATA 3 as transmission 2 of 10. The receiver's expected sequence is still 3, so it appends the bytes once and sends ACK 3; the sender then moves on to DATA 4. The transfer finished with 1 retransmission and matching bytes. <span class="todo">Replace or add a relay-logged trace from the lab run, e.g. test 8, which also shows duplicate suppression.</span></p>
+<p>Test 8 (lost data ACK), our sender and receiver through the course relay, rule <code>drop:s2c:ACK:1:first</code> (<code>evidence/tests/group/case08/</code>). Relay log (time in ms; c2s = sender→receiver):</p>
+<pre>t_ms=...295 c2s HELLO   sid=3188676767 seq=0 pass
+t_ms=...295 s2c ACK     sid=3188676767 seq=0 pass
+t_ms=...296 c2s DATA    sid=3188676767 seq=1 pass
+t_ms=...296 s2c ACK     sid=3188676767 seq=1 DROP
+t_ms=...795 c2s DATA    sid=3188676767 seq=1 pass   (retransmission 2/10)
+t_ms=...795 s2c ACK     sid=3188676767 seq=1 pass
+t_ms=...796 c2s FIN     sid=3188676767 seq=2 pass
+t_ms=...806 s2c FIN_ACK sid=3188676767 seq=2 pass</pre>
+<p>HELLO advertises 3 bytes and is ACKed with sequence 0. DATA 1 reaches the receiver, which writes the 3 bytes, advances its expected sequence to 2 and sends ACK 1, but the relay drops that ACK. The sender gets no ACK 1, so 500 ms after its transmission (…296 → …795) it resends DATA 1. The receiver now sees sequence <em>expected − 1</em>: it does not write the bytes again and only resends ACK 1 (its log shows a single <code>received DATA 1, 3/3 bytes</code>). The sender moves on to FIN 2; the receiver accepts it because the sequence is 2 and all 3 bytes have arrived, renames the temporary file, and sends FIN_ACK 2. Both exit 0 and the output is exactly <code>ABC</code>, so the duplicate DATA was suppressed. Two more explained traces, one for each reference-peer direction (test 7 with our sender, test 10 with our receiver showing a CRC-32 rejection), are in <code>evidence/FAULT_TRACES.md</code>.</p>
 
 <h2>8. Known limitations</h2>
 <ul>
@@ -215,14 +215,14 @@ bytes. Both programs are written in C++17 and share
 <li>The fixed 500 ms timeout is not adapted to the measured round-trip time.</li>
 <li>CRC-32 detects accidental corruption only; it does not authenticate packets.</li>
 <li>If a process is killed (for example with <code>SIGKILL</code>), the receiver's temporary file is left behind; the spec puts this out of scope.</li>
-<li>Our own Mac tests used a small local test receiver; graded fault cases rely on the course relay runs on Linux.</li>
+<li>Faults were tested one at a time with the deterministic course relay on localhost and on a two-device Kathará LAN; we did not test random, combined faults or a long-delay WAN link.</li>
 </ul>
 
 <h2>9. Contributions</h2>
 <table>
 <tr><th>Member</th><th>Work</th></tr>
 <tr><td>Victoria Morgan</td><td>Sender (<code>sender.cpp</code>), Makefile, packet-vector checker, test and field-trial scripts, field-trial data generator and sender change, Kathará guide, report.</td></tr>
-<tr><td>Joshua Oko</td><td>Packet encoder/parser (<code>fielddrop_packet.cpp</code>), receiver (<code>receiver.cpp</code>) <span class="todo">, plus any other work</span>.</td></tr>
+<tr><td>Joshua Oko</td><td>Packet encoder/parser (<code>fielddrop_packet.cpp</code>), receiver (<code>receiver.cpp</code>).</td></tr>
 </table>
 <p>AI assistance (Claude) is disclosed in <code>ACKNOWLEDGMENTS.md</code>, with what the group verified.</p>
 

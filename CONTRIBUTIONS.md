@@ -21,8 +21,8 @@
 - Receiver (`source/receiver.cpp`): single-session handling, endpoint and
   session filtering, duplicate DATA/HELLO/FIN handling, temporary file and
   rename, 15 s idle timeout and 6 s FIN linger, cleanup on failure.
-- _Joshua: add anything else you did (testing, lab runs, report sections)._
 
 ## Shared
 
-- Lab test runs, Kathará run, and report review.
+- Course-PC test runs, field trial and Kathará run: Victoria Morgan.
+- Report review: both members.
