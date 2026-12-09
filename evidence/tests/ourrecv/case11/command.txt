@@ -1,0 +1,5 @@
+Pair: ourrecv
+Sender: /home/morgano/FieldDrop_Course_Tools/fielddrop-send
+Receiver: /home/morgano/CPSC3780PROJECT/fielddrop-recv
+Relay/injector setting: --fault duplicate:c2s:DATA:1:first
+Command: "/home/morgano/FieldDrop_Course_Tools/scripts/run_case.sh" 11 "/home/morgano/FieldDrop_Course_Tools/fielddrop-send" "/home/morgano/CPSC3780PROJECT/fielddrop-recv"

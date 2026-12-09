@@ -1,0 +1,3 @@
+case=15 sender_exit=1 receiver_exit=NA folder=/tmp/fielddrop-case-15-613958
+PASS: oversized input rejected
+run_case.sh exit: 0

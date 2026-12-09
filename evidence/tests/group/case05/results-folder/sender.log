@@ -1,0 +1,1031 @@
+[    0.001] sending '/home/morgano/FieldDrop_Course_Tools/../FieldDrop_Student_Starter/tests/max_256k.bin' (262144 bytes) to 127.0.0.1:44005, session 0x9138c337
+[    0.001] send HELLO seq 0 len 4 (transmission 1/10)
+[    0.001] recv ACK seq 0
+[    0.002] send DATA seq 1 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 1
+[    0.002] send DATA seq 2 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 2
+[    0.002] send DATA seq 3 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 3
+[    0.002] send DATA seq 4 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 4
+[    0.002] send DATA seq 5 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 5
+[    0.002] send DATA seq 6 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 6
+[    0.002] send DATA seq 7 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 7
+[    0.002] send DATA seq 8 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 8
+[    0.002] send DATA seq 9 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 9
+[    0.002] send DATA seq 10 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 10
+[    0.002] send DATA seq 11 len 512 (transmission 1/10)
+[    0.002] recv ACK seq 11
+[    0.002] send DATA seq 12 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 12
+[    0.003] send DATA seq 13 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 13
+[    0.003] send DATA seq 14 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 14
+[    0.003] send DATA seq 15 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 15
+[    0.003] send DATA seq 16 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 16
+[    0.003] send DATA seq 17 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 17
+[    0.003] send DATA seq 18 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 18
+[    0.003] send DATA seq 19 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 19
+[    0.003] send DATA seq 20 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 20
+[    0.003] send DATA seq 21 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 21
+[    0.003] send DATA seq 22 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 22
+[    0.003] send DATA seq 23 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 23
+[    0.003] send DATA seq 24 len 512 (transmission 1/10)
+[    0.003] recv ACK seq 24
+[    0.003] send DATA seq 25 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 25
+[    0.004] send DATA seq 26 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 26
+[    0.004] send DATA seq 27 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 27
+[    0.004] send DATA seq 28 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 28
+[    0.004] send DATA seq 29 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 29
+[    0.004] send DATA seq 30 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 30
+[    0.004] send DATA seq 31 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 31
+[    0.004] send DATA seq 32 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 32
+[    0.004] send DATA seq 33 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 33
+[    0.004] send DATA seq 34 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 34
+[    0.004] send DATA seq 35 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 35
+[    0.004] send DATA seq 36 len 512 (transmission 1/10)
+[    0.004] recv ACK seq 36
+[    0.004] send DATA seq 37 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 37
+[    0.005] send DATA seq 38 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 38
+[    0.005] send DATA seq 39 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 39
+[    0.005] send DATA seq 40 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 40
+[    0.005] send DATA seq 41 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 41
+[    0.005] send DATA seq 42 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 42
+[    0.005] send DATA seq 43 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 43
+[    0.005] send DATA seq 44 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 44
+[    0.005] send DATA seq 45 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 45
+[    0.005] send DATA seq 46 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 46
+[    0.005] send DATA seq 47 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 47
+[    0.005] send DATA seq 48 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 48
+[    0.005] send DATA seq 49 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 49
+[    0.005] send DATA seq 50 len 512 (transmission 1/10)
+[    0.005] recv ACK seq 50
+[    0.006] send DATA seq 51 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 51
+[    0.006] send DATA seq 52 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 52
+[    0.006] send DATA seq 53 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 53
+[    0.006] send DATA seq 54 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 54
+[    0.006] send DATA seq 55 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 55
+[    0.006] send DATA seq 56 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 56
+[    0.006] send DATA seq 57 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 57
+[    0.006] send DATA seq 58 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 58
+[    0.006] send DATA seq 59 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 59
+[    0.006] send DATA seq 60 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 60
+[    0.006] send DATA seq 61 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 61
+[    0.006] send DATA seq 62 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 62
+[    0.006] send DATA seq 63 len 512 (transmission 1/10)
+[    0.006] recv ACK seq 63
+[    0.007] send DATA seq 64 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 64
+[    0.007] send DATA seq 65 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 65
+[    0.007] send DATA seq 66 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 66
+[    0.007] send DATA seq 67 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 67
+[    0.007] send DATA seq 68 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 68
+[    0.007] send DATA seq 69 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 69
+[    0.007] send DATA seq 70 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 70
+[    0.007] send DATA seq 71 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 71
+[    0.007] send DATA seq 72 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 72
+[    0.007] send DATA seq 73 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 73
+[    0.007] send DATA seq 74 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 74
+[    0.007] send DATA seq 75 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 75
+[    0.007] send DATA seq 76 len 512 (transmission 1/10)
+[    0.007] recv ACK seq 76
+[    0.007] send DATA seq 77 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 77
+[    0.008] send DATA seq 78 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 78
+[    0.008] send DATA seq 79 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 79
+[    0.008] send DATA seq 80 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 80
+[    0.008] send DATA seq 81 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 81
+[    0.008] send DATA seq 82 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 82
+[    0.008] send DATA seq 83 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 83
+[    0.008] send DATA seq 84 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 84
+[    0.008] send DATA seq 85 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 85
+[    0.008] send DATA seq 86 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 86
+[    0.008] send DATA seq 87 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 87
+[    0.008] send DATA seq 88 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 88
+[    0.008] send DATA seq 89 len 512 (transmission 1/10)
+[    0.008] recv ACK seq 89
+[    0.008] send DATA seq 90 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 90
+[    0.009] send DATA seq 91 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 91
+[    0.009] send DATA seq 92 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 92
+[    0.009] send DATA seq 93 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 93
+[    0.009] send DATA seq 94 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 94
+[    0.009] send DATA seq 95 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 95
+[    0.009] send DATA seq 96 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 96
+[    0.009] send DATA seq 97 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 97
+[    0.009] send DATA seq 98 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 98
+[    0.009] send DATA seq 99 len 512 (transmission 1/10)
+[    0.009] recv ACK seq 99
+[    0.009] send DATA seq 100 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 100
+[    0.010] send DATA seq 101 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 101
+[    0.010] send DATA seq 102 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 102
+[    0.010] send DATA seq 103 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 103
+[    0.010] send DATA seq 104 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 104
+[    0.010] send DATA seq 105 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 105
+[    0.010] send DATA seq 106 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 106
+[    0.010] send DATA seq 107 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 107
+[    0.010] send DATA seq 108 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 108
+[    0.010] send DATA seq 109 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 109
+[    0.010] send DATA seq 110 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 110
+[    0.010] send DATA seq 111 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 111
+[    0.010] send DATA seq 112 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 112
+[    0.010] send DATA seq 113 len 512 (transmission 1/10)
+[    0.010] recv ACK seq 113
+[    0.010] send DATA seq 114 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 114
+[    0.011] send DATA seq 115 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 115
+[    0.011] send DATA seq 116 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 116
+[    0.011] send DATA seq 117 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 117
+[    0.011] send DATA seq 118 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 118
+[    0.011] send DATA seq 119 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 119
+[    0.011] send DATA seq 120 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 120
+[    0.011] send DATA seq 121 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 121
+[    0.011] send DATA seq 122 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 122
+[    0.011] send DATA seq 123 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 123
+[    0.011] send DATA seq 124 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 124
+[    0.011] send DATA seq 125 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 125
+[    0.011] send DATA seq 126 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 126
+[    0.011] send DATA seq 127 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 127
+[    0.011] send DATA seq 128 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 128
+[    0.011] send DATA seq 129 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 129
+[    0.011] send DATA seq 130 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 130
+[    0.011] send DATA seq 131 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 131
+[    0.011] send DATA seq 132 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 132
+[    0.011] send DATA seq 133 len 512 (transmission 1/10)
+[    0.011] recv ACK seq 133
+[    0.011] send DATA seq 134 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 134
+[    0.012] send DATA seq 135 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 135
+[    0.012] send DATA seq 136 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 136
+[    0.012] send DATA seq 137 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 137
+[    0.012] send DATA seq 138 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 138
+[    0.012] send DATA seq 139 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 139
+[    0.012] send DATA seq 140 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 140
+[    0.012] send DATA seq 141 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 141
+[    0.012] send DATA seq 142 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 142
+[    0.012] send DATA seq 143 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 143
+[    0.012] send DATA seq 144 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 144
+[    0.012] send DATA seq 145 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 145
+[    0.012] send DATA seq 146 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 146
+[    0.012] send DATA seq 147 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 147
+[    0.012] send DATA seq 148 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 148
+[    0.012] send DATA seq 149 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 149
+[    0.012] send DATA seq 150 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 150
+[    0.012] send DATA seq 151 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 151
+[    0.012] send DATA seq 152 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 152
+[    0.012] send DATA seq 153 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 153
+[    0.012] send DATA seq 154 len 512 (transmission 1/10)
+[    0.012] recv ACK seq 154
+[    0.012] send DATA seq 155 len 512 (transmission 1/10)
+[    0.013] recv ACK seq 155
+[    0.013] send DATA seq 156 len 512 (transmission 1/10)
+[    0.013] recv ACK seq 156
+[    0.013] send DATA seq 157 len 512 (transmission 1/10)
+[    0.013] recv ACK seq 157
+[    0.013] send DATA seq 158 len 512 (transmission 1/10)
+[    0.013] recv ACK seq 158
+[    0.013] send DATA seq 159 len 512 (transmission 1/10)
+[    0.013] recv ACK seq 159
+[    0.013] send DATA seq 160 len 512 (transmission 1/10)
+[    0.013] recv ACK seq 160
+[    0.013] send DATA seq 161 len 512 (transmission 1/10)
+[    0.013] recv ACK seq 161
+[    0.013] send DATA seq 162 len 512 (transmission 1/10)
+[    0.013] recv ACK seq 162
+[    0.013] send DATA seq 163 len 512 (transmission 1/10)
+[    0.013] recv ACK seq 163
+[    0.013] send DATA seq 164 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 164
+[    0.014] send DATA seq 165 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 165
+[    0.014] send DATA seq 166 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 166
+[    0.014] send DATA seq 167 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 167
+[    0.014] send DATA seq 168 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 168
+[    0.014] send DATA seq 169 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 169
+[    0.014] send DATA seq 170 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 170
+[    0.014] send DATA seq 171 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 171
+[    0.014] send DATA seq 172 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 172
+[    0.014] send DATA seq 173 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 173
+[    0.014] send DATA seq 174 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 174
+[    0.014] send DATA seq 175 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 175
+[    0.014] send DATA seq 176 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 176
+[    0.014] send DATA seq 177 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 177
+[    0.014] send DATA seq 178 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 178
+[    0.014] send DATA seq 179 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 179
+[    0.014] send DATA seq 180 len 512 (transmission 1/10)
+[    0.014] recv ACK seq 180
+[    0.014] send DATA seq 181 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 181
+[    0.015] send DATA seq 182 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 182
+[    0.015] send DATA seq 183 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 183
+[    0.015] send DATA seq 184 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 184
+[    0.015] send DATA seq 185 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 185
+[    0.015] send DATA seq 186 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 186
+[    0.015] send DATA seq 187 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 187
+[    0.015] send DATA seq 188 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 188
+[    0.015] send DATA seq 189 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 189
+[    0.015] send DATA seq 190 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 190
+[    0.015] send DATA seq 191 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 191
+[    0.015] send DATA seq 192 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 192
+[    0.015] send DATA seq 193 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 193
+[    0.015] send DATA seq 194 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 194
+[    0.015] send DATA seq 195 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 195
+[    0.015] send DATA seq 196 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 196
+[    0.015] send DATA seq 197 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 197
+[    0.015] send DATA seq 198 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 198
+[    0.015] send DATA seq 199 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 199
+[    0.015] send DATA seq 200 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 200
+[    0.015] send DATA seq 201 len 512 (transmission 1/10)
+[    0.015] recv ACK seq 201
+[    0.016] send DATA seq 202 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 202
+[    0.016] send DATA seq 203 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 203
+[    0.016] send DATA seq 204 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 204
+[    0.016] send DATA seq 205 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 205
+[    0.016] send DATA seq 206 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 206
+[    0.016] send DATA seq 207 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 207
+[    0.016] send DATA seq 208 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 208
+[    0.016] send DATA seq 209 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 209
+[    0.016] send DATA seq 210 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 210
+[    0.016] send DATA seq 211 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 211
+[    0.016] send DATA seq 212 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 212
+[    0.016] send DATA seq 213 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 213
+[    0.016] send DATA seq 214 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 214
+[    0.016] send DATA seq 215 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 215
+[    0.016] send DATA seq 216 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 216
+[    0.016] send DATA seq 217 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 217
+[    0.016] send DATA seq 218 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 218
+[    0.016] send DATA seq 219 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 219
+[    0.016] send DATA seq 220 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 220
+[    0.016] send DATA seq 221 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 221
+[    0.016] send DATA seq 222 len 512 (transmission 1/10)
+[    0.016] recv ACK seq 222
+[    0.017] send DATA seq 223 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 223
+[    0.017] send DATA seq 224 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 224
+[    0.017] send DATA seq 225 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 225
+[    0.017] send DATA seq 226 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 226
+[    0.017] send DATA seq 227 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 227
+[    0.017] send DATA seq 228 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 228
+[    0.017] send DATA seq 229 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 229
+[    0.017] send DATA seq 230 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 230
+[    0.017] send DATA seq 231 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 231
+[    0.017] send DATA seq 232 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 232
+[    0.017] send DATA seq 233 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 233
+[    0.017] send DATA seq 234 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 234
+[    0.017] send DATA seq 235 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 235
+[    0.017] send DATA seq 236 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 236
+[    0.017] send DATA seq 237 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 237
+[    0.017] send DATA seq 238 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 238
+[    0.017] send DATA seq 239 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 239
+[    0.017] send DATA seq 240 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 240
+[    0.017] send DATA seq 241 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 241
+[    0.017] send DATA seq 242 len 512 (transmission 1/10)
+[    0.017] recv ACK seq 242
+[    0.017] send DATA seq 243 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 243
+[    0.018] send DATA seq 244 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 244
+[    0.018] send DATA seq 245 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 245
+[    0.018] send DATA seq 246 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 246
+[    0.018] send DATA seq 247 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 247
+[    0.018] send DATA seq 248 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 248
+[    0.018] send DATA seq 249 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 249
+[    0.018] send DATA seq 250 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 250
+[    0.018] send DATA seq 251 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 251
+[    0.018] send DATA seq 252 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 252
+[    0.018] send DATA seq 253 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 253
+[    0.018] send DATA seq 254 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 254
+[    0.018] send DATA seq 255 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 255
+[    0.018] send DATA seq 256 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 256
+[    0.018] send DATA seq 257 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 257
+[    0.018] send DATA seq 258 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 258
+[    0.018] send DATA seq 259 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 259
+[    0.018] send DATA seq 260 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 260
+[    0.018] send DATA seq 261 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 261
+[    0.018] send DATA seq 262 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 262
+[    0.018] send DATA seq 263 len 512 (transmission 1/10)
+[    0.018] recv ACK seq 263
+[    0.018] send DATA seq 264 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 264
+[    0.019] send DATA seq 265 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 265
+[    0.019] send DATA seq 266 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 266
+[    0.019] send DATA seq 267 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 267
+[    0.019] send DATA seq 268 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 268
+[    0.019] send DATA seq 269 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 269
+[    0.019] send DATA seq 270 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 270
+[    0.019] send DATA seq 271 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 271
+[    0.019] send DATA seq 272 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 272
+[    0.019] send DATA seq 273 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 273
+[    0.019] send DATA seq 274 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 274
+[    0.019] send DATA seq 275 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 275
+[    0.019] send DATA seq 276 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 276
+[    0.019] send DATA seq 277 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 277
+[    0.019] send DATA seq 278 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 278
+[    0.019] send DATA seq 279 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 279
+[    0.019] send DATA seq 280 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 280
+[    0.019] send DATA seq 281 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 281
+[    0.019] send DATA seq 282 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 282
+[    0.019] send DATA seq 283 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 283
+[    0.019] send DATA seq 284 len 512 (transmission 1/10)
+[    0.019] recv ACK seq 284
+[    0.020] send DATA seq 285 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 285
+[    0.020] send DATA seq 286 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 286
+[    0.020] send DATA seq 287 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 287
+[    0.020] send DATA seq 288 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 288
+[    0.020] send DATA seq 289 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 289
+[    0.020] send DATA seq 290 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 290
+[    0.020] send DATA seq 291 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 291
+[    0.020] send DATA seq 292 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 292
+[    0.020] send DATA seq 293 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 293
+[    0.020] send DATA seq 294 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 294
+[    0.020] send DATA seq 295 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 295
+[    0.020] send DATA seq 296 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 296
+[    0.020] send DATA seq 297 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 297
+[    0.020] send DATA seq 298 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 298
+[    0.020] send DATA seq 299 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 299
+[    0.020] send DATA seq 300 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 300
+[    0.020] send DATA seq 301 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 301
+[    0.020] send DATA seq 302 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 302
+[    0.020] send DATA seq 303 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 303
+[    0.020] send DATA seq 304 len 512 (transmission 1/10)
+[    0.020] recv ACK seq 304
+[    0.020] send DATA seq 305 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 305
+[    0.021] send DATA seq 306 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 306
+[    0.021] send DATA seq 307 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 307
+[    0.021] send DATA seq 308 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 308
+[    0.021] send DATA seq 309 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 309
+[    0.021] send DATA seq 310 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 310
+[    0.021] send DATA seq 311 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 311
+[    0.021] send DATA seq 312 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 312
+[    0.021] send DATA seq 313 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 313
+[    0.021] send DATA seq 314 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 314
+[    0.021] send DATA seq 315 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 315
+[    0.021] send DATA seq 316 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 316
+[    0.021] send DATA seq 317 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 317
+[    0.021] send DATA seq 318 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 318
+[    0.021] send DATA seq 319 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 319
+[    0.021] send DATA seq 320 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 320
+[    0.021] send DATA seq 321 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 321
+[    0.021] send DATA seq 322 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 322
+[    0.021] send DATA seq 323 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 323
+[    0.021] send DATA seq 324 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 324
+[    0.021] send DATA seq 325 len 512 (transmission 1/10)
+[    0.021] recv ACK seq 325
+[    0.021] send DATA seq 326 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 326
+[    0.022] send DATA seq 327 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 327
+[    0.022] send DATA seq 328 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 328
+[    0.022] send DATA seq 329 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 329
+[    0.022] send DATA seq 330 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 330
+[    0.022] send DATA seq 331 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 331
+[    0.022] send DATA seq 332 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 332
+[    0.022] send DATA seq 333 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 333
+[    0.022] send DATA seq 334 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 334
+[    0.022] send DATA seq 335 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 335
+[    0.022] send DATA seq 336 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 336
+[    0.022] send DATA seq 337 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 337
+[    0.022] send DATA seq 338 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 338
+[    0.022] send DATA seq 339 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 339
+[    0.022] send DATA seq 340 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 340
+[    0.022] send DATA seq 341 len 512 (transmission 1/10)
+[    0.022] recv ACK seq 341
+[    0.022] send DATA seq 342 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 342
+[    0.023] send DATA seq 343 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 343
+[    0.023] send DATA seq 344 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 344
+[    0.023] send DATA seq 345 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 345
+[    0.023] send DATA seq 346 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 346
+[    0.023] send DATA seq 347 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 347
+[    0.023] send DATA seq 348 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 348
+[    0.023] send DATA seq 349 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 349
+[    0.023] send DATA seq 350 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 350
+[    0.023] send DATA seq 351 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 351
+[    0.023] send DATA seq 352 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 352
+[    0.023] send DATA seq 353 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 353
+[    0.023] send DATA seq 354 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 354
+[    0.023] send DATA seq 355 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 355
+[    0.023] send DATA seq 356 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 356
+[    0.023] send DATA seq 357 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 357
+[    0.023] send DATA seq 358 len 512 (transmission 1/10)
+[    0.023] recv ACK seq 358
+[    0.024] send DATA seq 359 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 359
+[    0.024] send DATA seq 360 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 360
+[    0.024] send DATA seq 361 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 361
+[    0.024] send DATA seq 362 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 362
+[    0.024] send DATA seq 363 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 363
+[    0.024] send DATA seq 364 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 364
+[    0.024] send DATA seq 365 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 365
+[    0.024] send DATA seq 366 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 366
+[    0.024] send DATA seq 367 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 367
+[    0.024] send DATA seq 368 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 368
+[    0.024] send DATA seq 369 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 369
+[    0.024] send DATA seq 370 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 370
+[    0.024] send DATA seq 371 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 371
+[    0.024] send DATA seq 372 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 372
+[    0.024] send DATA seq 373 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 373
+[    0.024] send DATA seq 374 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 374
+[    0.024] send DATA seq 375 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 375
+[    0.024] send DATA seq 376 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 376
+[    0.024] send DATA seq 377 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 377
+[    0.024] send DATA seq 378 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 378
+[    0.024] send DATA seq 379 len 512 (transmission 1/10)
+[    0.024] recv ACK seq 379
+[    0.024] send DATA seq 380 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 380
+[    0.025] send DATA seq 381 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 381
+[    0.025] send DATA seq 382 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 382
+[    0.025] send DATA seq 383 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 383
+[    0.025] send DATA seq 384 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 384
+[    0.025] send DATA seq 385 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 385
+[    0.025] send DATA seq 386 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 386
+[    0.025] send DATA seq 387 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 387
+[    0.025] send DATA seq 388 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 388
+[    0.025] send DATA seq 389 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 389
+[    0.025] send DATA seq 390 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 390
+[    0.025] send DATA seq 391 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 391
+[    0.025] send DATA seq 392 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 392
+[    0.025] send DATA seq 393 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 393
+[    0.025] send DATA seq 394 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 394
+[    0.025] send DATA seq 395 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 395
+[    0.025] send DATA seq 396 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 396
+[    0.025] send DATA seq 397 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 397
+[    0.025] send DATA seq 398 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 398
+[    0.025] send DATA seq 399 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 399
+[    0.025] send DATA seq 400 len 512 (transmission 1/10)
+[    0.025] recv ACK seq 400
+[    0.025] send DATA seq 401 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 401
+[    0.026] send DATA seq 402 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 402
+[    0.026] send DATA seq 403 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 403
+[    0.026] send DATA seq 404 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 404
+[    0.026] send DATA seq 405 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 405
+[    0.026] send DATA seq 406 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 406
+[    0.026] send DATA seq 407 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 407
+[    0.026] send DATA seq 408 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 408
+[    0.026] send DATA seq 409 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 409
+[    0.026] send DATA seq 410 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 410
+[    0.026] send DATA seq 411 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 411
+[    0.026] send DATA seq 412 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 412
+[    0.026] send DATA seq 413 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 413
+[    0.026] send DATA seq 414 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 414
+[    0.026] send DATA seq 415 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 415
+[    0.026] send DATA seq 416 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 416
+[    0.026] send DATA seq 417 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 417
+[    0.026] send DATA seq 418 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 418
+[    0.026] send DATA seq 419 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 419
+[    0.026] send DATA seq 420 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 420
+[    0.026] send DATA seq 421 len 512 (transmission 1/10)
+[    0.026] recv ACK seq 421
+[    0.026] send DATA seq 422 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 422
+[    0.027] send DATA seq 423 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 423
+[    0.027] send DATA seq 424 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 424
+[    0.027] send DATA seq 425 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 425
+[    0.027] send DATA seq 426 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 426
+[    0.027] send DATA seq 427 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 427
+[    0.027] send DATA seq 428 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 428
+[    0.027] send DATA seq 429 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 429
+[    0.027] send DATA seq 430 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 430
+[    0.027] send DATA seq 431 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 431
+[    0.027] send DATA seq 432 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 432
+[    0.027] send DATA seq 433 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 433
+[    0.027] send DATA seq 434 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 434
+[    0.027] send DATA seq 435 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 435
+[    0.027] send DATA seq 436 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 436
+[    0.027] send DATA seq 437 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 437
+[    0.027] send DATA seq 438 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 438
+[    0.027] send DATA seq 439 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 439
+[    0.027] send DATA seq 440 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 440
+[    0.027] send DATA seq 441 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 441
+[    0.027] send DATA seq 442 len 512 (transmission 1/10)
+[    0.027] recv ACK seq 442
+[    0.027] send DATA seq 443 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 443
+[    0.028] send DATA seq 444 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 444
+[    0.028] send DATA seq 445 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 445
+[    0.028] send DATA seq 446 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 446
+[    0.028] send DATA seq 447 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 447
+[    0.028] send DATA seq 448 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 448
+[    0.028] send DATA seq 449 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 449
+[    0.028] send DATA seq 450 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 450
+[    0.028] send DATA seq 451 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 451
+[    0.028] send DATA seq 452 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 452
+[    0.028] send DATA seq 453 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 453
+[    0.028] send DATA seq 454 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 454
+[    0.028] send DATA seq 455 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 455
+[    0.028] send DATA seq 456 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 456
+[    0.028] send DATA seq 457 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 457
+[    0.028] send DATA seq 458 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 458
+[    0.028] send DATA seq 459 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 459
+[    0.028] send DATA seq 460 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 460
+[    0.028] send DATA seq 461 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 461
+[    0.028] send DATA seq 462 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 462
+[    0.028] send DATA seq 463 len 512 (transmission 1/10)
+[    0.028] recv ACK seq 463
+[    0.028] send DATA seq 464 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 464
+[    0.029] send DATA seq 465 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 465
+[    0.029] send DATA seq 466 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 466
+[    0.029] send DATA seq 467 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 467
+[    0.029] send DATA seq 468 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 468
+[    0.029] send DATA seq 469 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 469
+[    0.029] send DATA seq 470 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 470
+[    0.029] send DATA seq 471 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 471
+[    0.029] send DATA seq 472 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 472
+[    0.029] send DATA seq 473 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 473
+[    0.029] send DATA seq 474 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 474
+[    0.029] send DATA seq 475 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 475
+[    0.029] send DATA seq 476 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 476
+[    0.029] send DATA seq 477 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 477
+[    0.029] send DATA seq 478 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 478
+[    0.029] send DATA seq 479 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 479
+[    0.029] send DATA seq 480 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 480
+[    0.029] send DATA seq 481 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 481
+[    0.029] send DATA seq 482 len 512 (transmission 1/10)
+[    0.029] recv ACK seq 482
+[    0.029] send DATA seq 483 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 483
+[    0.030] send DATA seq 484 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 484
+[    0.030] send DATA seq 485 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 485
+[    0.030] send DATA seq 486 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 486
+[    0.030] send DATA seq 487 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 487
+[    0.030] send DATA seq 488 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 488
+[    0.030] send DATA seq 489 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 489
+[    0.030] send DATA seq 490 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 490
+[    0.030] send DATA seq 491 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 491
+[    0.030] send DATA seq 492 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 492
+[    0.030] send DATA seq 493 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 493
+[    0.030] send DATA seq 494 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 494
+[    0.030] send DATA seq 495 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 495
+[    0.030] send DATA seq 496 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 496
+[    0.030] send DATA seq 497 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 497
+[    0.030] send DATA seq 498 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 498
+[    0.030] send DATA seq 499 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 499
+[    0.030] send DATA seq 500 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 500
+[    0.030] send DATA seq 501 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 501
+[    0.030] send DATA seq 502 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 502
+[    0.030] send DATA seq 503 len 512 (transmission 1/10)
+[    0.030] recv ACK seq 503
+[    0.030] send DATA seq 504 len 512 (transmission 1/10)
+[    0.031] recv ACK seq 504
+[    0.031] send DATA seq 505 len 512 (transmission 1/10)
+[    0.031] recv ACK seq 505
+[    0.031] send DATA seq 506 len 512 (transmission 1/10)
+[    0.031] recv ACK seq 506
+[    0.031] send DATA seq 507 len 512 (transmission 1/10)
+[    0.031] recv ACK seq 507
+[    0.031] send DATA seq 508 len 512 (transmission 1/10)
+[    0.031] recv ACK seq 508
+[    0.031] send DATA seq 509 len 512 (transmission 1/10)
+[    0.031] recv ACK seq 509
+[    0.031] send DATA seq 510 len 512 (transmission 1/10)
+[    0.031] recv ACK seq 510
+[    0.031] send DATA seq 511 len 512 (transmission 1/10)
+[    0.031] recv ACK seq 511
+[    0.031] send DATA seq 512 len 512 (transmission 1/10)
+[    0.031] recv ACK seq 512
+[    0.031] send FIN seq 513 len 0 (transmission 1/10)
+[    0.044] recv FIN_ACK seq 513
+[    0.044] transfer complete: 262144 bytes, 514 transmissions, 0 retransmissions
+[    0.044] stats: elapsed_s=0.044 retransmissions=0 max_rss_kib=3204

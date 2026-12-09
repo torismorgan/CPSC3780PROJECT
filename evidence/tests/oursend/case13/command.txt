@@ -1,0 +1,5 @@
+Pair: oursend
+Sender: /home/morgano/CPSC3780PROJECT/fielddrop-send
+Receiver: /home/morgano/FieldDrop_Course_Tools/fielddrop-recv
+Relay/injector setting: --inject wrong-endpoint
+Command: "/home/morgano/FieldDrop_Course_Tools/scripts/run_case.sh" 13 "/home/morgano/CPSC3780PROJECT/fielddrop-send" "/home/morgano/FieldDrop_Course_Tools/fielddrop-recv"

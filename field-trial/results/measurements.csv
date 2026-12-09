@@ -1,0 +1,9 @@
+phase,trial,fault_setting,code_commit,sender_exit,receiver_exit,sha256_match,elapsed_s,retransmissions,max_rss_kib
+check,1,drop:c2s:DATA:10:first,67bb798,0,0,yes,0.509,1,2844
+check,1,corrupt:s2c:ACK:20:first,67bb798,0,0,yes,0.516,1,2900
+before,1,drop:c2s:DATA:10:first,12ab320,0,0,yes,0.511,1,2976
+after,1,drop:c2s:DATA:10:first,67bb798,0,0,yes,0.510,1,2892
+before,2,drop:c2s:DATA:10:first,12ab320,0,0,yes,0.512,1,3136
+after,2,drop:c2s:DATA:10:first,67bb798,0,0,yes,0.515,1,2844
+before,3,drop:c2s:DATA:10:first,12ab320,0,0,yes,0.512,1,3060
+after,3,drop:c2s:DATA:10:first,67bb798,0,0,yes,0.509,1,2656

@@ -1,0 +1,9 @@
+[    0.001] sending '/home/morgano/FieldDrop_Course_Tools/../FieldDrop_Student_Starter/tests/all_bytes.bin' (256 bytes) to 127.0.0.1:44003, session 0x5e3a4db6
+[    0.001] send HELLO seq 0 len 4 (transmission 1/10)
+[    0.002] recv ACK seq 0
+[    0.002] send DATA seq 1 len 256 (transmission 1/10)
+[    0.002] recv ACK seq 1
+[    0.002] send FIN seq 2 len 0 (transmission 1/10)
+[    0.002] recv FIN_ACK seq 2
+[    0.002] transfer complete: 256 bytes, 3 transmissions, 0 retransmissions
+[    0.002] stats: elapsed_s=0.002 retransmissions=0 max_rss_kib=2876

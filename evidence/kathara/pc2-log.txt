@@ -1,0 +1,29 @@
+9: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether ae:20:1d:de:95:ef brd ff:ff:ff:ff:ff:ff
+    inet 10.0.0.2/24 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::ac20:1dff:fede:95ef/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
+fielddrop-recv: listening on UDP port 43000
+fielddrop-recv: accepted HELLO, session 0x29c4d5c9, advertised size 8192 bytes
+fielddrop-recv: received DATA 1, 512/8192 bytes
+fielddrop-recv: received DATA 2, 1024/8192 bytes
+fielddrop-recv: received DATA 3, 1536/8192 bytes
+fielddrop-recv: received DATA 4, 2048/8192 bytes
+fielddrop-recv: received DATA 5, 2560/8192 bytes
+fielddrop-recv: received DATA 6, 3072/8192 bytes
+fielddrop-recv: received DATA 7, 3584/8192 bytes
+fielddrop-recv: received DATA 8, 4096/8192 bytes
+fielddrop-recv: received DATA 9, 4608/8192 bytes
+fielddrop-recv: received DATA 10, 5120/8192 bytes
+fielddrop-recv: received DATA 11, 5632/8192 bytes
+fielddrop-recv: received DATA 12, 6144/8192 bytes
+fielddrop-recv: received DATA 13, 6656/8192 bytes
+fielddrop-recv: received DATA 14, 7168/8192 bytes
+fielddrop-recv: received DATA 15, 7680/8192 bytes
+fielddrop-recv: received DATA 16, 8192/8192 bytes
+fielddrop-recv: file completed: /tmp/fielddrop-output2.bin (8192 bytes)
+fielddrop-recv: finished successfully
+receiver exit: 0
+dc404a613fedaeb54034514bc6505f56b933caa5250299ba7d094377a51caa46  /tmp/fielddrop-output2.bin
+-rw------- 1 root root 8192 Dec  9 16:07 /tmp/fielddrop-output2.bin

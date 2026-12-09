@@ -1,0 +1,8 @@
+FieldDrop relay v1 listening on 45007
+t_ms=197700533 dir=c2s type=HELLO sid=3854923771 seq=0 fault=pass endpoint_response=receiver
+t_ms=197700533 dir=s2c type=ACK sid=3854923771 seq=0 fault=pass endpoint_response=sender
+t_ms=197700533 dir=c2s type=DATA sid=3854923771 seq=1 fault=drop endpoint_response=receiver
+t_ms=197701033 dir=c2s type=DATA sid=3854923771 seq=1 fault=pass endpoint_response=receiver
+t_ms=197701033 dir=s2c type=ACK sid=3854923771 seq=1 fault=pass endpoint_response=sender
+t_ms=197701034 dir=c2s type=FIN sid=3854923771 seq=2 fault=pass endpoint_response=receiver
+t_ms=197701044 dir=s2c type=FIN_ACK sid=3854923771 seq=2 fault=pass endpoint_response=sender

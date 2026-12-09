@@ -1,0 +1,2 @@
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -o fielddrop-send source/sender.cpp source/fielddrop_packet.cpp -lz
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -o fielddrop-recv source/receiver.cpp source/fielddrop_packet.cpp -lz

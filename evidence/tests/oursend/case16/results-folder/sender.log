@@ -1,0 +1,23 @@
+[    0.000] sending '/home/morgano/FieldDrop_Course_Tools/../FieldDrop_Student_Starter/tests/abc.txt' (3 bytes) to 127.0.0.1:44016, session 0xe166b108
+[    0.000] send HELLO seq 0 len 4 (transmission 1/10)
+[    0.500] timeout waiting for ACK seq 0
+[    0.500] send HELLO seq 0 len 4 (transmission 2/10)
+[    1.000] timeout waiting for ACK seq 0
+[    1.000] send HELLO seq 0 len 4 (transmission 3/10)
+[    1.500] timeout waiting for ACK seq 0
+[    1.500] send HELLO seq 0 len 4 (transmission 4/10)
+[    1.999] timeout waiting for ACK seq 0
+[    2.000] send HELLO seq 0 len 4 (transmission 5/10)
+[    2.499] timeout waiting for ACK seq 0
+[    2.499] send HELLO seq 0 len 4 (transmission 6/10)
+[    2.999] timeout waiting for ACK seq 0
+[    2.999] send HELLO seq 0 len 4 (transmission 7/10)
+[    3.499] timeout waiting for ACK seq 0
+[    3.499] send HELLO seq 0 len 4 (transmission 8/10)
+[    3.999] timeout waiting for ACK seq 0
+[    3.999] send HELLO seq 0 len 4 (transmission 9/10)
+[    4.498] timeout waiting for ACK seq 0
+[    4.499] send HELLO seq 0 len 4 (transmission 10/10)
+[    4.998] timeout waiting for ACK seq 0
+[    4.998] giving up on HELLO seq 0 after 10 transmissions
+fielddrop-send: no ACK 0 for HELLO; transfer failed

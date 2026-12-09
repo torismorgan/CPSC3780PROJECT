@@ -1,0 +1,3 @@
+case=14 sender_exit=0 receiver_exit=0 folder=/tmp/fielddrop-case-14-613902
+PASS: transferred bytes match
+run_case.sh exit: 0

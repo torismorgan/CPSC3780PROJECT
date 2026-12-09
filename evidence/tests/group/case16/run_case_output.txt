@@ -1,0 +1,3 @@
+case=16 sender_exit=1 receiver_exit=1 folder=/tmp/fielddrop-case-16-612068
+PASS: existing output unchanged
+run_case.sh exit: 0

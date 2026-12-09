@@ -1,0 +1,5 @@
+Pair: group
+Sender: /home/morgano/CPSC3780PROJECT/fielddrop-send
+Receiver: /home/morgano/CPSC3780PROJECT/fielddrop-recv
+Relay/injector setting: --fault corrupt:c2s:DATA:1:first
+Command: "/home/morgano/FieldDrop_Course_Tools/scripts/run_case.sh" 10 "/home/morgano/CPSC3780PROJECT/fielddrop-send" "/home/morgano/CPSC3780PROJECT/fielddrop-recv"

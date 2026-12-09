@@ -1,0 +1,55 @@
+8: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 3a:8d:85:92:89:86 brd ff:ff:ff:ff:ff:ff
+    inet 10.0.0.1/24 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::388d:85ff:fe92:8986/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.387 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.288 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.291 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2046ms
+rtt min/avg/max/mdev = 0.288/0.322/0.387/0.045 ms
+[    0.116] sending 'input.bin' (8192 bytes) to 10.0.0.2:43000, session 0x29c4d5c9
+[    0.116] send HELLO seq 0 len 4 (transmission 1/10)
+[    0.117] recv ACK seq 0
+[    0.117] send DATA seq 1 len 512 (transmission 1/10)
+[    0.118] recv ACK seq 1
+[    0.118] send DATA seq 2 len 512 (transmission 1/10)
+[    0.118] recv ACK seq 2
+[    0.118] send DATA seq 3 len 512 (transmission 1/10)
+[    0.119] recv ACK seq 3
+[    0.119] send DATA seq 4 len 512 (transmission 1/10)
+[    0.119] recv ACK seq 4
+[    0.119] send DATA seq 5 len 512 (transmission 1/10)
+[    0.119] recv ACK seq 5
+[    0.119] send DATA seq 6 len 512 (transmission 1/10)
+[    0.120] recv ACK seq 6
+[    0.120] send DATA seq 7 len 512 (transmission 1/10)
+[    0.120] recv ACK seq 7
+[    0.120] send DATA seq 8 len 512 (transmission 1/10)
+[    0.120] recv ACK seq 8
+[    0.120] send DATA seq 9 len 512 (transmission 1/10)
+[    0.121] recv ACK seq 9
+[    0.121] send DATA seq 10 len 512 (transmission 1/10)
+[    0.122] recv ACK seq 10
+[    0.122] send DATA seq 11 len 512 (transmission 1/10)
+[    0.122] recv ACK seq 11
+[    0.122] send DATA seq 12 len 512 (transmission 1/10)
+[    0.123] recv ACK seq 12
+[    0.123] send DATA seq 13 len 512 (transmission 1/10)
+[    0.123] recv ACK seq 13
+[    0.123] send DATA seq 14 len 512 (transmission 1/10)
+[    0.124] recv ACK seq 14
+[    0.124] send DATA seq 15 len 512 (transmission 1/10)
+[    0.124] recv ACK seq 15
+[    0.125] send DATA seq 16 len 512 (transmission 1/10)
+[    0.125] recv ACK seq 16
+[    0.125] send FIN seq 17 len 0 (transmission 1/10)
+[    0.136] recv FIN_ACK seq 17
+[    0.136] transfer complete: 8192 bytes, 18 transmissions, 0 retransmissions
+[    0.136] stats: elapsed_s=0.136 retransmissions=0 max_rss_kib=2292
+sender exit: 0
+dc404a613fedaeb54034514bc6505f56b933caa5250299ba7d094377a51caa46  input.bin

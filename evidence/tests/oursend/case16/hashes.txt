@@ -1,0 +1,11 @@
+Results folder: /tmp/fielddrop-case-16-613032
+total 37
+drwxrwx---   2 morgano morgano    5 Dec  9 09:58 .
+drwxrwxrwt 106 root    root     113 Dec  9 09:58 ..
+-rw-rw----   1 morgano morgano   11 Dec  9 09:58 output.bin
+-rw-rw----   1 morgano morgano   33 Dec  9 09:58 receiver.log
+-rw-rw----   1 morgano morgano 1234 Dec  9 09:58 sender.log
+Input SHA-256:  -
+Output SHA-256: b48ed1895bff942135dda568a78b320ec96206710a83c3f2b9ce654d4ca45f4d
+Leftover temporary files in folder:
+(none)

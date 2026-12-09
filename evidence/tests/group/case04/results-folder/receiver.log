@@ -1,0 +1,20 @@
+fielddrop-recv: listening on UDP port 44004
+fielddrop-recv: accepted HELLO, session 0x994329a0, advertised size 8192 bytes
+fielddrop-recv: received DATA 1, 512/8192 bytes
+fielddrop-recv: received DATA 2, 1024/8192 bytes
+fielddrop-recv: received DATA 3, 1536/8192 bytes
+fielddrop-recv: received DATA 4, 2048/8192 bytes
+fielddrop-recv: received DATA 5, 2560/8192 bytes
+fielddrop-recv: received DATA 6, 3072/8192 bytes
+fielddrop-recv: received DATA 7, 3584/8192 bytes
+fielddrop-recv: received DATA 8, 4096/8192 bytes
+fielddrop-recv: received DATA 9, 4608/8192 bytes
+fielddrop-recv: received DATA 10, 5120/8192 bytes
+fielddrop-recv: received DATA 11, 5632/8192 bytes
+fielddrop-recv: received DATA 12, 6144/8192 bytes
+fielddrop-recv: received DATA 13, 6656/8192 bytes
+fielddrop-recv: received DATA 14, 7168/8192 bytes
+fielddrop-recv: received DATA 15, 7680/8192 bytes
+fielddrop-recv: received DATA 16, 8192/8192 bytes
+fielddrop-recv: file completed: /tmp/fielddrop-case-4-611445/output.bin (8192 bytes)
+fielddrop-recv: finished successfully

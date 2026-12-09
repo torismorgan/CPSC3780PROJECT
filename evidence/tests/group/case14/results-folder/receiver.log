@@ -1,0 +1,6 @@
+fielddrop-recv: listening on UDP port 44014
+fielddrop-recv: accepted HELLO, session 0x401663f4, advertised size 3 bytes
+fielddrop-recv: ignored FIN: sequence or file size does not match
+fielddrop-recv: received DATA 1, 3/3 bytes
+fielddrop-recv: file completed: /tmp/fielddrop-case-14-611982/output.bin (3 bytes)
+fielddrop-recv: finished successfully

@@ -1,0 +1,11 @@
+Results folder: /tmp/fielddrop-case-15-612041
+total 37
+drwxrwx---  2 morgano morgano      5 Dec  9 09:56 .
+drwxrwxrwt 87 root    root        94 Dec  9 09:56 ..
+-rw-rw----  1 morgano morgano     38 Dec  9 09:56 relay.log
+-rw-rw----  1 morgano morgano     55 Dec  9 09:56 sender.log
+-rw-rw----  1 morgano morgano 262145 Dec  9 09:56 too-large.bin
+Input SHA-256:  (262,145-byte file, not kept)
+Output SHA-256: no output.bin
+Leftover temporary files in folder:
+(none)

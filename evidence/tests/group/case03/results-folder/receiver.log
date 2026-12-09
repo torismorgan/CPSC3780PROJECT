@@ -1,0 +1,5 @@
+fielddrop-recv: listening on UDP port 44003
+fielddrop-recv: accepted HELLO, session 0x31f2c054, advertised size 256 bytes
+fielddrop-recv: received DATA 1, 256/256 bytes
+fielddrop-recv: file completed: /tmp/fielddrop-case-3-611386/output.bin (256 bytes)
+fielddrop-recv: finished successfully

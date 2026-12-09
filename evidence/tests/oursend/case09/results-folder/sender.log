@@ -1,0 +1,11 @@
+[    0.000] sending '/home/morgano/FieldDrop_Course_Tools/../FieldDrop_Student_Starter/tests/abc.txt' (3 bytes) to 127.0.0.1:45009, session 0xbe8289b8
+[    0.000] send HELLO seq 0 len 4 (transmission 1/10)
+[    0.001] recv ACK seq 0
+[    0.001] send DATA seq 1 len 3 (transmission 1/10)
+[    0.001] recv ACK seq 1
+[    0.001] send FIN seq 2 len 0 (transmission 1/10)
+[    0.500] timeout waiting for FIN_ACK seq 2
+[    0.500] send FIN seq 2 len 0 (transmission 2/10)
+[    0.501] recv FIN_ACK seq 2
+[    0.501] transfer complete: 3 bytes, 4 transmissions, 1 retransmissions
+[    0.501] stats: elapsed_s=0.501 retransmissions=1 max_rss_kib=2800
