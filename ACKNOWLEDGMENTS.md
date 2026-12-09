@@ -1,35 +1,37 @@
 # Acknowledgments
 
+## Who did what
+
+- **Victoria Morgan** wrote the sender (`source/sender.cpp`), the test and
+  field-trial scripts, ran all the course-PC tests, the field trial and the
+  Kathará transfer, and prepared the report.
+- **Joshua Oko** set up the GitHub repository and wrote the packet code
+  (`source/fielddrop_packet.cpp`, `.hpp`): header encoding, CRC-32 and
+  packet validation. He also wrote the receiver (`source/receiver.cpp`):
+  it accepts one sender at a time, saves data to a temporary file that is
+  renamed only after FIN, ignores duplicate DATA, times out after 15 seconds,
+  waits 6 seconds after FIN, and deletes the temporary file if anything fails.
+
 ## AI assistance
 
-**Claude (Anthropic), via Claude Code** helped write:
+We used Claude (Anthropic) as a coding assistant. It helped write the sender,
+a small fix to the receiver's DATA-length check, the test and field-trial
+scripts, the field-trial data generator, and drafts of the documentation and
+report.
 
-- `source/sender.cpp`, including the field-trial memory change;
-- the receiver's exact DATA-length check in `source/receiver.cpp`;
-- the Makefile change and `make check-vectors`;
-- `tests/packet_vector_check.cpp`, `field-trial/make_field_data.cpp`;
-- the orchestration scripts `tests/run_cp1.sh`, `tests/run_all.sh`,
-  `tests/make_zip.sh`, `field-trial/run_trial.sh`;
-- drafts of the README, field-trial and Kathará guides, and the report.
+## What we verified ourselves
 
-**What we verified ourselves:**
-
-- All five published ABC packets are reproduced byte for byte, and a
-  corrupted copy is rejected (`make check-vectors`).
-- Localhost transfers of the empty, ABC, all-byte, 8 KiB and 262,144-byte
-  fixtures with our sender and receiver: exit 0 and identical bytes.
-- Rejection of a 262,145-byte input, invalid ports and wrong argument counts
-  before any packet is sent; the receiver refuses an existing output.
-- A retransmission after a lost DATA packet (`evidence/local/`).
-- The course-tool runs, Kathará transfer and field-trial measurements in
-  `evidence/` and `field-trial/results/` were run by the group on a course
-  Linux PC.
-
-Both members read and can explain the code they are credited with in
-`CONTRIBUTIONS.md`.
+- Our encoder matches all five published ABC packets byte for byte
+  (`make check-vectors`).
+- All 18 required tests passed in all three pairs (54/54) with the course
+  tools on a course Linux PC (`tests/RESULTS.md`, `evidence/tests/`).
+- The Kathará pc1 → pc2 transfer succeeded with matching SHA-256 hashes
+  (`evidence/kathara/`).
+- The field-trial measurements were run by us on the course PC
+  (`field-trial/results/`).
+- We read and can explain the code we are each credited with.
 
 ## Other sources
 
-- CPSC 3780 FieldDrop assignment, Checkpoint 1 handout, starter README and
-  course tool guide.
-- zlib `crc32` (linked with `-lz`).
+- CPSC 3780 FieldDrop assignment, starter files and course tool guide.
+- zlib `crc32`.

@@ -16,6 +16,7 @@
 
 ## Joshua Oko
 
+- Set up the GitHub repository with the starter files.
 - Packet encoder and parser (`source/fielddrop_packet.cpp/.hpp`): header
   layout, network byte order, CRC-32, per-type validation.
 - Receiver (`source/receiver.cpp`): single-session handling, endpoint and
