@@ -15,5 +15,4 @@ out*.bin
 field-trial/make-field-data
 field-trial/build-*/
 FieldDrop_Group*.zip
-report.pdf
 report/report-draft.pdf
