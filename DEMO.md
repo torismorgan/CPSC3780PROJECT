@@ -25,7 +25,7 @@ sh kathara/stage_submission.sh ~/demo/FieldDrop_Group03
 
 5. Start lab:
 ```
-cd kathara && kathara lstart --shared
+cd kathara && kathara lclean && kathara lstart --shared
 ```
 
 6. In **pc1** and **pc2**:
